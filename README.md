@@ -33,7 +33,12 @@ chmod +x GwaiBot-Linux.AppImage
 
 ## Cập nhật
 
-GwaiBot không tự cập nhật. Tải bản mới ở trang này rồi cài đè lên bản cũ.
+Từ bản 0.46.2, GwaiBot tự kiểm tra bản mới:
+
+- **Windows và Linux**: ứng dụng tự tải bản mới. Bấm **Khởi động lại để cập nhật** khi được hỏi.
+- **Mac**: ứng dụng báo **Có bản cập nhật**. Bấm **Tải xuống**, thoát GwaiBot, rồi kéo bản mới vào Applications để thay bản cũ.
+
+Đang dùng bản 0.46.1 trở về trước thì tải bản mới ở trang này và cài đè một lần. Dữ liệu của bạn vẫn giữ nguyên.
 
 ## Kiểm tra file
 
